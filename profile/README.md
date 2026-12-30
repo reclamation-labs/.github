@@ -1,35 +1,40 @@
 # Reclamation Labs
 
-**Engineering the future of multiplayer gaming.**
+**Competition infrastructure for multiplayer games.**
 
-Reclamation Labs is an independent engineering initiative dedicated to multiplayer game technology, competitive systems, developer tools, and digital preservation.
+Reclamation Labs is an independent engineering studio. We design and build the systems competitive multiplayer runs on: matchmaking, ratings, networking, replays and developer tools. We build from scratch, we test to destruction, and we publish work other developers can depend on.
 
-We build with a focus on simplicity, correctness, reproducibility, and respect for the communities and technologies that came before us.
+Our home is SubSpace, one of the first great online multiplayer games. We preserve its history and engineer its future.
 
-## Available now
+## Released
 
-**[Match Engine](https://github.com/reclamation-labs/match-engine)** 0.1.0, a developer preview. A Rust library that runs matchmaking for SubSpace zones and other multiplayer games, from the queue to the result. Free and open source under the MIT License.
+| | |
+| --- | --- |
+| **[Match Engine](https://github.com/reclamation-labs/match-engine)** 0.1.0 | The matchmaking core, in Rust with no dependencies. Queues, balanced teams, ready checks, penalties, results and ratings, from 1v1 to 16v16 and free-for-all. |
+| **[Match Engine Server](https://github.com/reclamation-labs/match-engine-server)** 0.1.0 | The whole engine beside your game, open to any language over TCP and JSON. Ratings and confirmed results survive crashes and restarts. |
 
-## Areas of work
+Both are developer previews under the MIT License.
+
+## How we engineer
+
+- **Correct first.** Match Engine Server went through more than 1,000 simulated crashes. It never lost a confirmed result, and never counted one twice.
+- **Independent review.** Someone who didn't write the code tries to break it before it ships.
+- **Evidence over claims.** Tests, measurements and limits are published beside the source.
+- **Built to be owned.** Clear interfaces, few dependencies, a permissive license. What you run is yours.
+
+## Where we work
 
 | Area | Focus |
 | --- | --- |
-| Engine systems | Game simulation, rendering, networking, and replay technology |
-| Competitive systems | Matchmaking, match orchestration, and competitive research |
-| Heritage and preservation | SubSpace maps, settings, formats, and technical history |
-| Developer tools | Purpose-built utilities for multiplayer game development |
+| Competitive systems | Matchmaking, ratings and match orchestration |
+| Engine systems | Simulation, rendering, networking and replays |
+| Heritage and preservation | SubSpace maps, settings, formats and technical history |
+| Developer tools | Purpose-built utilities for multiplayer development |
 
-## Engineering principles
+## Build with us
 
-- Clear interfaces and purposeful architecture.
-- Independently useful software, with documented dependencies and provenance.
-- Reproducible builds, tests, and evidence-backed performance claims.
-- Appropriate open-source licensing and attribution.
-
-## Project status
-
-Match Engine is our first public release. It has been tested with simulated players, not in live games, and its interface may change before 1.0. Our other projects are in development and will be listed here when they have passed their release review.
+Run a zone, a league or a bot? Start with the [five-minute start](https://github.com/reclamation-labs/match-engine-server#five-minute-start), or write to support@subspacereclamation.com.
 
 Founded by Uku.
 
-[SubSpace Reclamation](https://subspacereclamation.com) · support@subspacereclamation.com
+[SubSpace Reclamation](https://subspacereclamation.com) · [Labs](https://www.subspacereclamation.com/labs) · © 2026 Reclamation Labs LLC
