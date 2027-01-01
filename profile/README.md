@@ -13,7 +13,7 @@ Our home is SubSpace, one of the first great online multiplayer games. We preser
 | **[Match Engine](https://github.com/reclamation-labs/match-engine)** 0.2.0 | The matchmaking core, in Rust with no dependencies. Queues, balanced teams, ready checks, penalties, results and ratings, from 1v1 to 16v16 and free-for-all. |
 | **[Match Engine Server](https://github.com/reclamation-labs/match-engine-server)** 0.2.0 | The whole engine beside your game, open to any language over TCP and JSON. Ratings and confirmed results survive crashes and restarts. |
 | **[Browser Transport](https://github.com/reclamation-labs/browser-transport)** 0.1.0 | Real-time multiplayer from a web page, for any UDP game server. WebTransport first, WebSocket where UDP is blocked. |
-| **[Zone Adapter](https://github.com/reclamation-labs/zone-adapter)** 0.1.0 | Match Engine for zones that cannot change their server, subgame included. A bot takes the queue, starts the matches and keeps the ranks. |
+| **[Zone Adapter](https://github.com/reclamation-labs/zone-adapter)** 0.2.0 | Match Engine for zones that cannot change their server, subgame included. A bot takes the queue, runs base duels, duels, elimination and more, and keeps the ratings. [Download for Windows and Linux](https://github.com/reclamation-labs/zone-adapter/releases/tag/v0.2.0). |
 
 All four are developer previews under the MIT License.
 
